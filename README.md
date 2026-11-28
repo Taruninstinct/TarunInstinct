@@ -1,14 +1,13 @@
-
 # Hi, I'm Tarun CD 👋
 
 ### Engineering Student | Software Development | AI & Machine Learning
 
-I'm an engineering student passionate about building practical technology solutions and solving real-world problems through software development, machine learning, and data-driven applications.
+I'm an engineering student passionate about developing technology-driven solutions and solving real-world problems through programming, machine learning, and software development.
 
-- 🔭 Interested in AI, Machine Learning and Software Development.
-- 💻 Exploring Python, C++ and Data Structures & Algorithms.
-- 🌱 Continuously improving my technical and problem-solving skills.
-- 🤝 Interested in collaborative development and innovative projects.
+- 💻 Interested in Software Development, Artificial Intelligence and Machine Learning.
+- 🌱 Continuously learning Data Structures, Algorithms and emerging technologies.
+- 🔬 Interested in building practical applications and collaborative technical projects.
+- 🤝 Open to learning opportunities and collaborative development.
 
 ---
 
@@ -19,35 +18,79 @@ I'm an engineering student passionate about building practical technology soluti
 - C++
 
 **Areas of Interest**
-- Machine Learning
 - Artificial Intelligence
+- Machine Learning
 - Data Analytics
 - Data Structures and Algorithms
 - Internet of Things (IoT)
+- Software Development
 
 ---
 
 ## 🚀 Featured Projects
 
 ### 1. Carbon AI Smart Sustainability Advisor
-An AI-driven platform designed to measure, predict and optimize carbon footprints using machine learning and real-time data.
 
-🔗 [View Repository](https://github.com/Taruninstinct/Carbon-AI-Smart-Sustainability-Advisor)
+An intelligent, AI-driven platform designed to measure, predict, and optimize corporate or individual carbon footprints using machine learning and real-time data.
+
+**My Contributions:**
+- Contributed to the development and implementation of project components.
+- Wrote code for the application's functionality.
+- Worked on integrating different software components.
+
+🔗 **Repository:** [Carbon AI Smart Sustainability Advisor](https://github.com/Taruninstinct/Carbon-AI-Smart-Sustainability-Advisor)
+
+---
 
 ### 2. SHAP LSTM Battery Health Monitor
-Collaborative project focused on battery health monitoring.
 
-🔗 [View Repository](https://github.com/thrillingly/SHAP_LSTM_BatteryHealthMonitor)
+A collaborative project focused on battery health monitoring using LSTM-based prediction and SHAP-based explainability.
+
+**My Contributions:**
+- Contributed to coding and implementing project modules.
+- Worked on software components related to battery health monitoring.
+- Participated in the development of the project.
+
+🔗 **Repository:** [SHAP LSTM Battery Health Monitor](https://github.com/thrillinglyf/SHAP_LSTM_BatteryHealthMonitor)
+
+---
 
 ### 3. CCN Project
-Collaborative technical project.
 
-🔗 [View Repository](https://github.com/thrillingly/CCN_project)
+A collaborative project based on Computer Communication Networks concepts and practical implementation.
 
-### 4. Data Structure and Algorithms
-Practice and implementation of data structures and algorithms using C++.
+**My Contributions:**
+- Developed code for assigned project components.
+- Contributed to implementing project functionality.
+- Worked on the technical development of the application.
 
-🔗 [View Repository](https://github.com/Instinct07)
+🔗 **Repository:** [CCN Project](https://github.com/thrillinglyf/CCN_project)
+
+---
+
+### 4. Carbon Emission Predictor
+
+A machine learning-based project focused on carbon emission prediction and providing sustainability-related suggestions.
+
+**My Contributions:**
+- Contributed to coding and implementing project functionality.
+- Worked on the development of prediction-related components.
+- Participated in integrating application components.
+
+🔗 **Repository:** [Carbon Emission Predictor and Suggestive AI](https://github.com/Varoon6969/Carbon-emission-predictor-and-suggestive-ai)
+
+---
+
+### 5. WebScraper Judgements
+
+A web scraping project focused on collecting judgement-related information from online sources.
+
+**My Contributions:**
+- Developed code for web scraping functionality.
+- Contributed to extracting and processing web-based information.
+- Worked on implementing the data collection workflow.
+
+🔗 **Repository:** [WebScraper Judgements](https://github.com/SuvRules777/WebScraper_judgements)
 
 ---
 
@@ -59,8 +102,8 @@ Engineering Student
 
 ## 📫 Connect With Me
 
-- LinkedIn: [Tarun CD](https://www.linkedin.com/in/tarun-c-d-75b5012a8)
-- GitHub: [Taruninstinct](https://github.com/Taruninstinct)
+- **LinkedIn:** [Tarun CD](https://www.linkedin.com/in/tarun-c-d-75b5012a8)
+- **GitHub:** [Taruninstinct](https://github.com/Taruninstinct)
 
 ---
 
