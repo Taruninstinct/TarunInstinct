@@ -68,7 +68,7 @@ A collaborative project based on Computer Communication Networks concepts and pr
 
 ---
 
-### 5. WebScraper Judgements
+### 4. WebScraper Judgements
 
 A web scraping project focused on collecting judgement-related information from online sources.
 
