@@ -68,19 +68,6 @@ A collaborative project based on Computer Communication Networks concepts and pr
 
 ---
 
-### 4. Carbon Emission Predictor
-
-A machine learning-based project focused on carbon emission prediction and providing sustainability-related suggestions.
-
-**My Contributions:**
-- Contributed to coding and implementing project functionality.
-- Worked on the development of prediction-related components.
-- Participated in integrating application components.
-
-🔗 **Repository:** [Carbon Emission Predictor and Suggestive AI](https://github.com/Varoon6969/Carbon-emission-predictor-and-suggestive-ai)
-
----
-
 ### 5. WebScraper Judgements
 
 A web scraping project focused on collecting judgement-related information from online sources.
