@@ -29,20 +29,7 @@ I'm an engineering student passionate about developing technology-driven solutio
 
 ## 🚀 Featured Projects
 
-### 1. Carbon AI Smart Sustainability Advisor
-
-An intelligent, AI-driven platform designed to measure, predict, and optimize corporate or individual carbon footprints using machine learning and real-time data.
-
-**My Contributions:**
-- Contributed to the development and implementation of project components.
-- Wrote code for the application's functionality.
-- Worked on integrating different software components.
-
-🔗 **Repository:** [Carbon AI Smart Sustainability Advisor](https://github.com/Taruninstinct/Carbon-AI-Smart-Sustainability-Advisor)
-
----
-
-### 2. SHAP LSTM Battery Health Monitor
+### 1. SHAP LSTM Battery Health Monitor
 
 A collaborative project focused on battery health monitoring using LSTM-based prediction and SHAP-based explainability.
 
@@ -55,7 +42,7 @@ A collaborative project focused on battery health monitoring using LSTM-based pr
 
 ---
 
-### 3. CCN Project
+### 2. CCN Project
 
 A collaborative project based on Computer Communication Networks concepts and practical implementation.
 
@@ -68,7 +55,7 @@ A collaborative project based on Computer Communication Networks concepts and pr
 
 ---
 
-### 4. WebScraper Judgements
+### 3. WebScraper Judgements
 
 A web scraping project focused on collecting judgement-related information from online sources.
 
